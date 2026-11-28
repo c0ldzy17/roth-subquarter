@@ -1,0 +1,20 @@
+name: Verify Lean proof
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          auto-config: false
+          build: false
+      - run: lake exe cache get
+      - run: python3 verify.py --receipt verification-run.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verification-receipt
+          path: verification-run.json
