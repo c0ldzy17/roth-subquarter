@@ -3,7 +3,7 @@
 Let $r_3(N)$ be the largest size of a subset of $\{1,\ldots,N\}$ containing no three terms $a,a+d,a+2d$ with $d>0$. For every fixed real $s<1/4$, there are constants $c_s>0$ and $N_s$ such that, for all $N\ge N_s$,
 
 $$
-r_3(N)\le N\exp\!\left(-c_s(\log N)^s\right).
+r_3(N)\le N\exp\left(-c_s(\log N)^s\right).
 $$
 
 For example, one can take $s=0.2499$. Both $c_s$ and $N_s$ may depend on $s$. Reaching the exact exponent $s=1/4$ remains a separate problem.
