@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "completed_at_utc": "2026-11-28T12:12:46+00:00",
+  "compiler": "Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "proof_inputs_sha256": "b995c774e93a7810a64ee0b0bcc2ee7c108e0ec034bd6485fd88eb0d8b30bc89",
+  "theorem_axioms": {
+    "R3.CheckedQuarter.all_subquarter": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "R3.CheckedQuarter.sets_subquarter": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "audited_project_declarations": 3139,
+  "replayed_project_modules": 221,
+  "kernel_checker": "LeanChecker.replayFromImports"
+}
